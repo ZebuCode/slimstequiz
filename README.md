@@ -2,6 +2,8 @@
 
 Web app om een slimste quiz te organiseren.
 
+https://zebucode.github.io/slimstequiz/
+
 Gebruik `index.html` om teams toe te voegen en de quiz te starten.
 Hou het quizvenster open en zichtbaar, bij voorkeur op een tweede scherm.
 
